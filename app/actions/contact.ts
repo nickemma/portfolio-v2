@@ -7,6 +7,17 @@ interface ContactPayload {
     message: string;
 }
 
+// Escape user input before inserting it into the email HTML so visitors
+// can't inject links, images or markup into the message you receive.
+function escapeHtml(value: string): string {
+    return value
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+}
+
 export async function sendContactEmail(
     payload: ContactPayload,
 ): Promise<{ success: boolean; error?: string }> {
@@ -47,19 +58,26 @@ export async function sendContactEmail(
             },
         });
 
+        const safe = {
+            name: escapeHtml(name),
+            email: escapeHtml(email),
+            subject: escapeHtml(subject ?? ""),
+            message: escapeHtml(message).replace(/\n/g, "<br>"),
+        };
+
         const to = process.env.CONTACT_EMAIL ?? "nicholasemmanuel321@gmail.com";
 
         await transporter.sendMail({
             from: `"Portfolio Contact" <${process.env.SMTP_USER}>`,
             to,
             replyTo: email,
-            subject: `[Portfolio] ${subject || "New Message"}`,
+            subject: `[Portfolio] ${(subject || "New Message").replace(/[\r\n]+/g, " ")}`,
             html: `
         <div style="font-family:monospace;background:#04080f;color:#e8f0fe;padding:2rem;border:1px solid rgba(0,229,255,0.2)">
-          <h2 style="color:#00e5ff;margin-top:0">New message from ${name}</h2>
-          <p><strong style="color:#7d8fa4">EMAIL</strong><br>${email}</p>
-          <p><strong style="color:#7d8fa4">SUBJECT</strong><br>${subject}</p>
-          <p><strong style="color:#7d8fa4">MESSAGE</strong><br>${message.replace(/\n/g, "<br>")}</p>
+          <h2 style="color:#00e5ff;margin-top:0">New message from ${safe.name}</h2>
+          <p><strong style="color:#7d8fa4">EMAIL</strong><br>${safe.email}</p>
+          <p><strong style="color:#7d8fa4">SUBJECT</strong><br>${safe.subject}</p>
+          <p><strong style="color:#7d8fa4">MESSAGE</strong><br>${safe.message}</p>
         </div>
       `,
         });

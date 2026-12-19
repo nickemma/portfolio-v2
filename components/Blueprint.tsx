@@ -1,9 +1,10 @@
 import ScrollReveal from "./ScrollReveal";
 
 const stages = [
-    { num: "01", title: "Build the foundations", detail: "HTTP, concurrency, messaging & storage" },
-    { num: "02", title: "Make systems dependable", detail: "Replication, operations & security" },
-    { num: "03", title: "Measure. Learn. Investigate.", detail: "ML, AI infrastructure & research capstones" },
+    { num: "01", title: "Learn the machine", detail: "Linux, Go and Python from zero" },
+    { num: "02", title: "Build Switchyard", detail: "Go services, Rust systems, Raft & networking" },
+    { num: "03", title: "Run it in production", detail: "Kubernetes, AWS, messaging, caching & tenancy" },
+    { num: "04", title: "Specialise", detail: "AI infra, storage engines or cloud & network capstones" },
 ];
 
 export default function Blueprint() {
@@ -19,7 +20,7 @@ export default function Blueprint() {
                     <div className="grid grid-cols-1 lg:grid-cols-[1.35fr_1fr]">
                         <div className="p-7 sm:p-10 lg:p-12">
                             <div className="font-mono text-[0.6rem] text-cyan tracking-[0.2em] uppercase mb-6">
-                                Public curriculum / Built to share
+                                Public curriculum / Free &amp; open source
                             </div>
                             <h2
                                 id="blueprint-title"
@@ -28,18 +29,19 @@ export default function Blueprint() {
                                 THE BLUEPRINT
                             </h2>
                             <p className="text-primary text-lg sm:text-xl leading-relaxed mb-4 max-w-xl">
-                                From your first request to distributed systems.
+                                From your first command to AI infrastructure.
                             </p>
                             <p className="text-[0.88rem] text-grey leading-[1.8] max-w-xl">
-                                I built a public path through backend and infrastructure
-                                engineering around one evolving system: Runway, a jobs
-                                platform. Step-by-step guides, failure experiments and
-                                interactive labs lead into AI infrastructure and research
+                                I built a free, open path into systems, distributed systems
+                                and AI infrastructure around one evolving system: Switchyard,
+                                a Go control plane running a Rust data plane. Every module ends
+                                in a gate that injects failures, browser labs let you break
+                                things safely, and three specialist tracks end in benchmarked
                                 capstones.
                             </p>
                             <div className="flex flex-wrap items-center gap-x-7 gap-y-5 mt-8">
                                 <a
-                                    href="https://nicholas-blueprint.vercel.app/"
+                                    href="https://www.systemsblueprint.tech/"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center gap-3 border border-cyan bg-cyan px-5 py-3 font-mono text-[0.65rem] tracking-[0.08em] uppercase text-bg hover:bg-transparent hover:text-cyan transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan"
