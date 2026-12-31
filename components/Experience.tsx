@@ -7,7 +7,11 @@ const experiences = [
         company: "Westpay Global Resources",
         location: "Lagos, Nigeria · Remote",
         bullets: [
-          "Contributed to the development of a fintech payments platform, focusing on backend services for identity verification and transaction processing. Implemented secure, idempotent APIs and robust credential management to improve service reliability and security. Participated in the full software development lifecycle, including planning, testing, deployment, and code reviews, ensuring high-quality and maintainable solutions."],
+            "Built idempotency for payments on Banr, the company's payments product, so that a customer isn't charged twice.",
+            "With the team, made that hold when a customer reloads during a payment: the payment reference is saved before the charge and used again after a reload, and a log records every retry.",
+            "Built the product's user interface with the team, and the Banr and Westpay websites on my own in Next.js.",
+            "Joined on contract and moved to a full-time role.",
+        ],
     },
     {
         period: "Feb 2026 — Present",
@@ -15,16 +19,17 @@ const experiences = [
         company: "Truth4Daily",
         location: "Lagos, Nigeria · Remote",
         bullets: [
-            "Architecting the platform infrastructure — API design, data model, delivery pipeline, and reliability engineering — for a faith-companion platform targeting 685M+ African Christians."
+            "Design and build the backend of a daily devotional app, before launch: the API, the data model and the daily delivery of content.",
         ],
     },
     {
         period: "May 2023 — Jun 2025",
         role: "Software Engineer",
         company: "Atop Web Technologies",
-        location: "Stockholm, Sweden (Remote)",
+        location: "Stockholm, Sweden (Remote) · Contract",
         bullets: [
-            "Contributed to the development of a B2B SaaS event streaming platform, focusing on backend services and real-time event infrastructure. Implemented and optimized backend features using NestJS, PostgreSQL, Redis, WebSockets, and Docker, improving data processing efficiency by 30% while enhancing the platform's scalability and reliability. Collaborated with cross-functional teams to deliver role-based workflows for judges, dancers, studio owners, and event organizers, enabling seamless live scoring, event updates, music streaming, and judge verdicts.",
+            "Built backend services for a B2B event platform, with live scoring over WebSockets, where many clients read and update the same event at once.",
+            "Built role-based workflows for judges, dancers, studio owners and organisers, with PostgreSQL for storage and Redis for fast shared state.",
         ],
     },
     {
@@ -33,7 +38,8 @@ const experiences = [
         company: "Taaleem.ma",
         location: "Casablanca, Morocco (Remote) · Contract",
         bullets: [
-            "Built RESTful backend services with NestJS and PostgreSQL to power an educational platform, enabling features that drove a 25% increase in student enrollment and an auto-grading engine that returned assignment results to 91% of students within 24 hours.",
+            "Built an auto-grading engine that replaced manual review of assignments on an online education platform.",
+            "Built the REST services behind course delivery and assessment, with NestJS and PostgreSQL.",
         ],
     },
     {
@@ -42,9 +48,7 @@ const experiences = [
         company: "XOOMMIT",
         location: "Brazil (Remote) · Part-time",
         bullets: [
-            "Collaborated with cross-functional teams to implement client-centric solutions tailored to specific business needs.",
-            "Contributed to the development of customized solutions, demonstrating effective communication and understanding of client requirements.",
-            "Engaged in a dynamic environment at XOOMMIT, enhancing problem-solving skills and adaptability.",
+            "Worked on frontend features for client projects. Learned GraphQL during the internship and built an API with it for the team.",
         ],
     },
 ];
