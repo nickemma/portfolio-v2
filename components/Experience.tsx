@@ -53,7 +53,7 @@ const education = {
     degree: "B.Sc. Computer Science",
     gpa: "GPA 3.80 / 4.0",
     school: "University of the People",
-    location: "Pasadena, CA",
+    location: "Wilmington, DE",
     period: "Expected March 2027",
 };
 
