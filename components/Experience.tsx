@@ -19,7 +19,7 @@ const experiences = [
         ],
     },
     {
-        period: "May 2023 — Jun 2025",
+        period: "May 2023 — Oct 2025",
         role: "Software Engineer",
         company: "Atop Web Technologies",
         location: "Stockholm, Sweden (Remote)",
