@@ -2,7 +2,7 @@ import ScrollReveal from "./ScrollReveal";
 
 const experiences = [
     {
-        period: "May 2026 — Present",
+        period: "2026 — Present",
         role: "Software & Infrastructure Engineer",
         company: "Westpay Global Resources",
         location: "Lagos, Nigeria · Remote",
@@ -10,7 +10,7 @@ const experiences = [
           "Contributed to the development of a fintech payments platform, focusing on backend services for identity verification and transaction processing. Implemented secure, idempotent APIs and robust credential management to improve service reliability and security. Participated in the full software development lifecycle, including planning, testing, deployment, and code reviews, ensuring high-quality and maintainable solutions."],
     },
     {
-        period: "Feb 2026 — Present",
+        period: "2026 — Present",
         role: "Founder & CTO",
         company: "Truth4Daily",
         location: "Lagos, Nigeria · Remote",
@@ -19,7 +19,7 @@ const experiences = [
         ],
     },
     {
-        period: "May 2023 — Oct 2025",
+        period: "2023 — 2025",
         role: "Software Engineer",
         company: "Atop Web Technologies",
         location: "Stockholm, Sweden (Remote)",
@@ -28,7 +28,7 @@ const experiences = [
         ],
     },
     {
-        period: "Jan 2023 — Aug 2023",
+        period: "2023",
         role: "Back End Developer",
         company: "Taaleem.ma",
         location: "Casablanca, Morocco (Remote) · Contract",
@@ -37,7 +37,7 @@ const experiences = [
         ],
     },
     {
-        period: "Apr 2022 — Jan 2023",
+        period: "2022 — 2023",
         role: "Frontend Developer Intern",
         company: "XOOMMIT",
         location: "Brazil (Remote) · Part-time",
